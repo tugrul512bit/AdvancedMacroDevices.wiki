@@ -48,6 +48,7 @@ if same command is repeated:
 
 if ALU is cached too:
 
+```
 +-------+-------+-------+-------+--------+-------+-------------------+
 |  BUS  |  BUS  |  BUS  |  BUS  |   BUS  |  BUS  | MEMORY CONTROLLER |
 +-------+-------+-------+-------+--------+-------+-------------------+
@@ -61,6 +62,7 @@ if ALU is cached too:
 +-------+-------+-------+-------+--------+-------+
 |       |       |CONTROL|       |        |       |
 +-------+-------+-------+-------+--------+-------+
+```
 
 - CONTROL asks CACHE for computation
 - CACHE returns precomputed data to CONTROL
