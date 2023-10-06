@@ -54,10 +54,13 @@ Example use-case of unified circular BUS as a "single-bus architecture" on 6x2 g
 Each BUS module carries 4 data nodes with information about:
 
 - source module type of data (for receiving results back, retirement, looping back for computing special functions)
-- destination module type of data (in case re-routing or load-balancing allowed)
+- destination module type of data (in case re-routing or load-balancing is allowed)
 - source module id
 - destination module id
 - data type (instruction, opcode, address, data, interrupt)
 - data value
 - context type (for out-of-order execution, branch-prediction, special-function computation, n-way threading per core, lanes of SIMD/SIMT, etc)
 - context id
+- list of "I am connected to THIS type of module at THAT many jumps far from here" so that any connected module knows shortest paths to some resources
+- reservation id (when reserved for a module temporarily, possibly for solving a dead-lock)
+- reservation type (so some other modules with same type can contribute to same BUS while blocking other modules, optional)
