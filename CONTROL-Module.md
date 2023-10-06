@@ -13,4 +13,4 @@ Control module can do:
 
 Player may choose only few of these features and distribute rest of features to multiple CONTROL modules for efficiency or design simplicity.
 
-CONTROL module only commands ALU/FPU/DECODE/REGISTER modules. Those modules manage their own requirements on their own. For example, ALU generates a memory request after CONTROL sends "c = a + b" where a and b are memory operands. Then a CACHE CONTROL or MEMORY CONTROL module connected to the same BUS can take that request and serve data.
+CONTROL module only commands ALU/FPU/DECODE/REGISTER modules. Those modules manage their own requirements on their own. For example, ALU generates a memory request after CONTROL sends "c = a + b" where a and b are memory operands. Then a CACHE CONTROL or MEMORY CONTROL module connected to the same BUS can take that request and serve data directly to ALU. CONTROL becomes client of ALU, ALU becomes client of CACHE, CACHE becomes client of RAM.
