@@ -47,3 +47,4 @@ Example use-case of unified circular BUS as a "single-bus architecture" on 6x2 g
 - The leftmost BUS would occasionally receive instructions or data that are cached by cache-control (for decode or for alu)
 - middle bus units would be actively used for all kinds of data from instructions to opcodes to data
 - if player unlocks high level of electronics skills and SIMT or SIMD technologies, this would improve some bottlenecks here (like releasing some bandwidth for more data by reducing instructions)
+- this particular design may or may not deadlock
