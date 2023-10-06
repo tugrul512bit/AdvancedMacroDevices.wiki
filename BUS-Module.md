@@ -34,7 +34,7 @@ Example use-case of unified circular BUS as a "single-bus architecture" on 6x2 g
 ```
 +-------+-------+-------+-------+--------+-------+
 | CACHE | CACHE | CACHE | ALU   | CONTROL| DECODE|
-| BANK  | BANK  |CONTROL|       |       |        |       
+| BANK  | BANK  |CONTROL|       |        |       |       
 +-------+-------+-------+-------+--------+-------+
 |  BUS  |  BUS  |  BUS  |  BUS  |   BUS  |  BUS  |
 +-------+-------+-------+-------+--------+-------+
