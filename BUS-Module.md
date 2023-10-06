@@ -1,8 +1,8 @@
-Bus module is the backbone of communication of whole CPU. It is the only way of sending data, command and address from one module to another module.
+Bus module is the backbone of communication inside the CPU. It is the only way of sending data, command and address from one module to another.
 
 ![unified bus](https://github.com/tugrul512bit/AdvancedMacroDevices/blob/master/wiki/bus.jpg)
 
-To make CPU designing give more fun without losing much reality, BUS has some features:
+To maintain a balance between realism and fun, the BUS is given some features:
 
 - it has unified address/data/instruction line
 - each BUS module cell has circular connection & data propagation inside itself, leading to 4-way parallelism on maximum 4 connected modules
