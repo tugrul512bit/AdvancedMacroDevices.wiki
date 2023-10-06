@@ -48,3 +48,16 @@ Example use-case of unified circular BUS as a "single-bus architecture" on 6x2 g
 - middle bus units would be actively used for all kinds of data from instructions to opcodes to data
 - if player unlocks high level of electronics skills and SIMT or SIMD technologies, this would improve some bottlenecks here (like releasing some bandwidth for more data by reducing instructions)
 - this particular design may or may not deadlock
+
+---
+
+Each BUS module carries 4 data nodes with information about:
+
+- source module type of data (for receiving results back, retirement, looping back for computing special functions)
+- destination module type of data (in case re-routing or load-balancing allowed)
+- source module id
+- destination module id
+- data type (instruction, opcode, address, data, interrupt)
+- data value
+- context type (for out-of-order execution, branch-prediction, special-function computation, n-way threading per core, lanes of SIMD/SIMT, etc)
+- context id
