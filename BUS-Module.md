@@ -10,7 +10,8 @@ Since it is a unified BUS, total available bandwidth per line can be 100% used b
 
 Player can change the way BUS is accessed:
 
-- default: all to all available
+- default: all to all available, with all kinds of data allowed
 - dedicated to single module id as source to another module id as destination (or both ways instead of one-way)
 - dedicated to single module type as source to another module type as destination
 - dedicated to N concurrent data in-flight
+- dedicated to a specific data type (plain data, instruction, opcode, address, interrupt)
