@@ -26,3 +26,23 @@ Since each BUS module has 4 connection points on a circular path with only few r
 - take 3 iterations to reach maximum distance (counter-clockwise next), minimum 1 iteration (clockwise next)
 - has 2x,3x,...10x the frequency of CPU/other modules to ease the latency problems
 - connect to other BUS modules to make long chains of data-paths spanning whole CPU at the same time carrying more data in-flight to help evading deadlocks
+
+-----
+
+Example use-case of unified circular BUS as a "single-bus architecture" on 6x2 grid:
+
+```
++-------+-------+-------+-------+--------+-------+
+| CACHE | CACHE | CACHE | ALU   | CONTROL| DECODE|
+| BANK  | BANK  |CONTROL|       |       |        |       
++-------+-------+-------+-------+--------+-------+
+|  BUS  |  BUS  |  BUS  |  BUS  |   BUS  |  BUS  |
++-------+-------+-------+-------+--------+-------+
+|       |       |  RAM  |       |        |       |
++-------+-------+-------+-------+--------+-------+
+
+```
+
+- The rightmost BUS would receive only instructions and opcodes
+- The leftmost BUS would occasionally receive instructions or data that are cached by cache-control (for decode or for alu)
+- middle bus units would be actively used for all kinds of data from instructions to opcodes to data
