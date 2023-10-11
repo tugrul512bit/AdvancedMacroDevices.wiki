@@ -32,7 +32,7 @@ Intelligence is one of the most important stats with many different bonuses thro
 
 - unlocks extra options in module settings like extra capacity for cache or extra calculation options in ALU.
 
-- With Eureka effect, it adds a small chance to discover a new tech on every levelup without any time/skill cost.
+- With Eureka effect, it adds a small chance to invent a new tech on every levelup without any time/skill cost.
 
 ## Charisma
 
@@ -64,7 +64,11 @@ Players are advised to start game with other stats higher because initial condit
 
 ## Base Skills
 
+(Roots of tree)
+
 ## Advanced Skills
+
+(Leaf nodes)
 
 # Character Classes
 
