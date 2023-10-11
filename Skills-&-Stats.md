@@ -18,10 +18,12 @@ Creating a processor requires serious dedication of time on learning multiple br
 
 This is the most important stat. It acts like a multiplier for skills of workers of corporation. Sometimes it only adds a flat value bonus on some stats of workers. Also optimizes work-flow in hq to decrease number of turns for a tech to be researched.
 
-Players are advised to start game with other stats higher because starting conditions will not be enough to start a big corporation but a small garage at best, with minimal hardware, alone. Only when number of workers increases to hundreds, this skill gains more weight against all skills. Until that time, developing a fully functional CPU is vital for the initial impression of customers on the corporation. This is mainly achieved by other skills.
+Players are advised to start game with other stats higher because initial conditions will not be enough to begin a big corporation but a small garage at best, with minimal hardware, alone. Only when number of workers increases to hundreds, this skill gains more weight against all skills. Until that time, developing a fully functional CPU is vital for the initial impression of customers on the corporation. This is mainly achieved by other skills such as electronics.
 
 # Skills
 
 ## Base Skills
 
 ## Advanced Skills
+
+# Character Classes
