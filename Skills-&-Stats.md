@@ -85,6 +85,7 @@ This is the most balanced class to design above-average cpus and manage the corp
 - starts game with 5 research points that are distributable to basic technologies
 
 - register file module gets 1 more register at each class level. This is very useful on decreasing memory dependency of various algorithms & installing more ALUs (that require registers for inputs & outputs).
+- 1d12 x1000 coins per turn income
 
 ## Physics Engineer
 
@@ -94,6 +95,7 @@ While being a catalyst on making more advanced materials & nano particles is use
 - decreased power consumption per module, depends on class level
 - stacked module unlocked at class level 20
 - internal heat-spreader quality increases with every even class level (2,4,...)
+- 1d6 x1000 coins per turn income
 
 ## Banker
 
@@ -106,3 +108,5 @@ Coming from a wealthy background, banker class is the far end of the spectrum wh
 - +1 leadership on every 4 levels (4, 8, 12, ...)
 
 - +3% chance to find an investor per turn
+
+- 2d20 x1000 coins per turn income
