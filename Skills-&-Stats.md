@@ -2,6 +2,22 @@ Creating a processor requires serious dedication of time on learning multiple br
 
 # Stats
 
+## Learning
+
+## Research & Development
+
+## Strength
+
+## Health
+
+## Intelligence
+
+## Charisma
+
+## Leadership
+
+This is the most important stat. It acts like a multiplier for skills of workers of corporation. Sometimes it only adds a flat value bonus on some stats of workers. Also optimizes work-flow in hq.
+
 # Skills
 
 ## Base Skills
