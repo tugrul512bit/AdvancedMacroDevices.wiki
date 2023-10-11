@@ -30,7 +30,7 @@ Players are advised to start game with other stats higher because initial condit
 
 ## Processor Architect
 
-Fully dedicated mind on CPU design enables vast comouting technologies quicker and better than others but loses focus on economics & material optimizations.
+Fully dedicated mind on CPU design enables vast computing technologies quicker and better than others but loses focus on economics & material optimizations.
 
 - starts with cache skill level 1
 - starting coins is capped at 50k & there is no income
