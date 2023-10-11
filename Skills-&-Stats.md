@@ -10,11 +10,21 @@ Learning is also used in reverse-engineering action in turn-based phase. Higher 
 
 ## Research & Development
 
+The main source of new technologies is constant brainstorming and experimenting. R&D skill improves both chance of success and time to complete development of a tech.
+
+Corporations without R&D investment are doomed to fail. They can still rebrand others' products or evade taxes but can not win. Only unique ideas and performance improvements can pull enough customers to survive for decades.
+
 ## Strength
+
+This is the least important stat in the game. Helps player survive rare events like assassinations and decreases recovery times for restructuring office. Also helps carrying more computer parts when attempting theft.
 
 ## Health
 
+Increases expected life-time of player, increases survival chance against assasinations, earthquakes and meteor showers. Decreases recovery time from diseases.
+
 ## Intelligence
+
+
 
 ## Charisma
 
