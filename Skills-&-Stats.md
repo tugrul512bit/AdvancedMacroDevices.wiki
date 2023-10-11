@@ -24,9 +24,35 @@ Increases expected life-time of player, increases survival chance against assasi
 
 ## Intelligence
 
+Intelligence is one of the most important stats with many different bonuses throughout the game. 
 
+- gives minor bonuses to processor efficiency, including production cost and power requirement.
+
+- decreases total number of turns to complete research for new technologies. This is powerful when combined with r&d.
+
+- unlocks extra options in module settings like extra capacity for cache or extra calculation options in ALU.
+
+- With Eureka effect, it adds a small chance to discover a new tech on every levelup without any time/skill cost.
 
 ## Charisma
+
+This skill is most effective in social actions like:
+
+- success in maintaining prestige after a serious cpu failure for customers (like an error, a deadlock or simply unstable voltage level)
+
+- attracting investors every turn
+
+- attracting customers in realtime strategy phase
+
+- cheating in benchmarks without consequences
+
+- building a fanbase that will buy same cpu even if it fails to compute c=a+b, even if its sold for astronomical prices
+
+- hiring more and better workers
+
+- higher chances of making an API popular (hence the hardware that will use it)
+
+- bribing key people for more fame or income with unfair actions (this will have consequences)
 
 ## Leadership
 
