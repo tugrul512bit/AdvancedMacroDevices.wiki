@@ -1,4 +1,4 @@
-Creating a processor requires serious dedication of time on learning multiple branches like electronics, programming and operating system design. For the sake of keeping fun to players, operating system is not included but all assembly-level coding & benchmarking of various algorithms from sorting to rendering are included. Then somebof these are optional for players who like focusing on economics & corporation management.
+Creating a processor requires serious dedication of time on learning multiple branches like electronics, programming and operating system design. For the sake of keeping fun to players, operating system is not included but all assembly-level coding & benchmarking of various algorithms from sorting to rendering are included. Then some of these are optional for players who like focusing on economics & corporation management. But doing micromanagement improves performance and quality.
 
 # Stats
 
@@ -16,7 +16,9 @@ Creating a processor requires serious dedication of time on learning multiple br
 
 ## Leadership
 
-This is the most important stat. It acts like a multiplier for skills of workers of corporation. Sometimes it only adds a flat value bonus on some stats of workers. Also optimizes work-flow in hq.
+This is the most important stat. It acts like a multiplier for skills of workers of corporation. Sometimes it only adds a flat value bonus on some stats of workers. Also optimizes work-flow in hq to decrease number of turns for a tech to be researched.
+
+Players are advised to start game with other stats higher because starting conditions will not be enough to start a big corporation but a small garage at best, with minimal hardware, alone. Only when number of workers increases to hundreds, this skill gains more weight against all skills. 
 
 # Skills
 
