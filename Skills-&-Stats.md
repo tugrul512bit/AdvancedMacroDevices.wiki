@@ -4,6 +4,10 @@ Creating a processor requires serious dedication of time on learning multiple br
 
 ## Learning
 
+On early stages, it is very important to accumulate enough skill points to unlock latest technologies before adversaries do. Learning stat increases skill point gain per character level.
+
+Learning is also used in reverse-engineering action in turn-based phase. Higher learning increases chances of success in cloning a technology. But this costs many times the default cost of doing it by r&d.
+
 ## Research & Development
 
 ## Strength
