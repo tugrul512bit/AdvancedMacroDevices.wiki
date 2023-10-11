@@ -27,3 +27,9 @@ Players are advised to start game with other stats higher because initial condit
 ## Advanced Skills
 
 # Character Classes
+
+## Electronics Engineer
+
+This is the most balanced class to design above-average cpus and manage the corporation with minimal weaknesses.
+
+- optimizes wiring to save wafer which is equivalent to +1 on each dimension of wafer grid. This is especially most important bonus on early-game when design area is small.
