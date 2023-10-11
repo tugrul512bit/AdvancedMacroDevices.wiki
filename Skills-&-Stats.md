@@ -30,7 +30,11 @@ Players are advised to start game with other stats higher because initial condit
 
 ## Processor Architect
 
+Fully dedicated mind on CPU design enables vast comouting technologies quicker and better than others but loses focus on economics & material optimizations.
 
+- starts with cache skill level 1
+- starting coins is capped at 50k & there is no income
+- on every class level, 1 bus module in cpu wafer counts as non-existent for the heat/power/number of transistor calculations
 
 ## Electronics Engineer
 
@@ -49,6 +53,7 @@ While being a catalyst on making more advanced materials & nano particles is use
 - increased maximum clock frequency, depends on class level
 - decreased power consumption per module, depends on class level
 - stacked module unlocked at class level 20
+- internal heat-spreader quality increases with every even class level (2,4,...)
 
 ## Banker
 
