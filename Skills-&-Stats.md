@@ -45,3 +45,19 @@ This is the most balanced class to design above-average cpus and manage the corp
 ## Physics Engineer
 
 While being a catalyst on making more advanced materials & nano particles is useful for physics engineer, there is certain loss of discipline on algorithms & logic gates. At the end of the day, strengths and weaknesses allow player to reach the goal through a different path.
+
+- increased maximum clock frequency, depends on class level
+- decreased power consumption per module, depends on class level
+- stacked module unlocked at class level 20
+
+## Banker
+
+Coming from a wealthy background, banker class is the far end of the spectrum who tries to apply same algorithms on circuits & data instead of money. 
+
+- starts game with Banker's Algorithm unlocked for Control Unit module.
+
+- starting coins is tripled (including the extra from lowered stats)
+
+- +1 leadership on every 4 levels (4, 8, 12, ...)
+
+- +3% chance to find an investor per turn
