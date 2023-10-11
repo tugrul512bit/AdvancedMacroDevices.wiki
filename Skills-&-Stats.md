@@ -28,8 +28,20 @@ Players are advised to start game with other stats higher because initial condit
 
 # Character Classes
 
+## Processor Architect
+
+
+
 ## Electronics Engineer
 
 This is the most balanced class to design above-average cpus and manage the corporation with minimal weaknesses.
 
-- optimizes wiring to save wafer which is equivalent to +1 on each dimension of wafer grid. This is especially most important bonus on early-game when design area is small.
+- optimizes wiring to save wafer which is equivalent to +1 on each dimension of wafer grid at player level 1 (not class level). This is especially most important bonus on early-game when design area is small. At levels 5, 10, 15, ..., adds +1 again.
+
+- starts game with 5 research points that are distributable to basic technologies
+
+- register file module gets 1 more register at each class level. This is very useful on decreasing memory dependency of various algorithms & installing more ALUs (that require registers for inputs & outputs).
+
+## Physics Engineer
+
+While being a catalyst on making more advanced materials & nano particles is useful for physics engineer, there is certain loss of discipline on algorithms & logic gates. At the end of the day, strengths and weaknesses allow player to reach the goal through a different path.
