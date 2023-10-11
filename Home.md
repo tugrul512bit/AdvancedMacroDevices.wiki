@@ -1,3 +1,3 @@
-Welcome to the Advanced Macro Devices wiki!
+Welcome to the Advanced Macro Devices: Deadlock Tycoon wiki!
 
 Main feature of this game is the CPU-designing part. It gives player an opportunity to build a CPU in a "modular" way as easy as possible without reducing fun. Then the design can be sold to other corporations or directly produced for profit. Being successful on design, benchmark & production gives experience to the player then the player levels certain skills up for unlocking better technologies such as out of order execution, speculative execution, SIMD, SIMT, until the ultimate CPU is designed for absolute market dominance.
