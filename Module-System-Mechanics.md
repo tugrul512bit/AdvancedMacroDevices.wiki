@@ -6,8 +6,9 @@ The CPU simulation runs on simple sets of rules that are applied to each module 
 
 By completing a different loop for each phase, the CPU is simulated as a parallel device with all modules working independently & concurrently.
 
-BUS module is a bit different from other modules:
+BUS module is different from other modules in communication:
 
 - 4 internal input registers rotate clockwise
 - if an internal input register is empty and if its aligned outer input register has data, then data is taken from there and outer input is cleared
 - there is no central output, data exits the BUS only when an output is empty & aligned with the internal input register.
+- every register has multiple channels: when one is not empty, next channel is selected for data transmission. This way, concurrent bidirectional data movement is possible. Otherwise a single channel is only enough to do in-order bidirectional communication. Also unidirectional bandwidth can be increased with multiple channels but it costs extra power, production cost and research.
