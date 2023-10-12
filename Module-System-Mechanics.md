@@ -5,3 +5,9 @@ The CPU simulation runs on simple sets of rules that are applied to each module 
 - for all modules: if there is any central output data, find a path to send it and if path is not blocked (by data), write the result to there and clear the central output.
 
 By completing a different loop for each phase, the CPU is simulated as a parallel device with all modules working independently & concurrently.
+
+BUS module is a bit different from other modules:
+
+- 4 internal input registers rotate clockwise
+- if an internal input register is empty and if its aligned outer input register has data, then data is taken from there and outer input is cleared
+- there is no central output, data exits the BUS only when an output is empty & aligned with the internal input register.
